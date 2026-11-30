@@ -9,8 +9,8 @@ RouteWatch is a Windows desktop app for retrieving shipment data by branch, savi
 
 ## Pair members
 
-- Student 1: [Enter name]
-- Student 2: [Enter name]
+- Student 1: John Paul A. Cañarejo
+- Student 2: James A. Dales
 
 ## Requirements
 

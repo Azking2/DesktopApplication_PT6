@@ -5,7 +5,6 @@ RouteWatch is a Windows desktop app for retrieving shipment data by branch, savi
 ## Project files
 
 - `RouteWatch-Starter/` — application source, solution, xUnit tests, and self-contained Windows x64 release under `publish/win-x64/`.
-- `Performance-Task-6-Student-Handout.md`, `RouteWatch-Test-Case-Suite.md`, `Student-Setup-and-Verification.md`, and `HubLink-Student-API-Reference.md` — task references.
 - `Verification-Record.md` — build, test, and manual-check results.
 
 ## Pair members
@@ -28,8 +27,6 @@ dotnet build .\RouteWatch.sln
 dotnet test .\RouteWatch.sln
 ```
 
-The assessed xUnit tests use fake HTTP responses, JSON fixtures, and temporary SQLite databases. They do not require the HubLink server.
-
 ## Run the app
 
 From `RouteWatch-Starter`, run:
@@ -42,13 +39,9 @@ The app reads `RouteWatch.Desktop\appsettings.json` beside its executable. The A
 
 The self-contained release is in `RouteWatch-Starter\publish\win-x64`. Run `RouteWatch.Desktop.exe` from that folder and keep its files together.
 
-## HubLink service
-
-The instructor-provided HubLink test service is separate and is not included here. Follow `Student-Setup-and-Verification.md` to start it and complete the manual checks.
-
 ## Verification
 
-The recorded automated result is **10 passed, 0 failed, 0 skipped**. The verification record describes manual desktop checks that still need student confirmation and the two pair-name placeholders to fill in.
+The recorded automated result is **10 passed, 0 failed, 0 skipped**. See `Verification-Record.md` for results and remaining manual checks.
 
 ## Acknowledgement
 

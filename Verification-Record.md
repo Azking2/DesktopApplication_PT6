@@ -4,7 +4,7 @@
 
 Command: `dotnet test RouteWatch.sln --no-restore -m:1 -v:minimal`
 
-Result: **10 passed, 0 failed, 0 skipped**. The run covered all eight required cases, the starter HTTP-handler example, and a supplemental delayed-refresh MVVM check.
+Result: **10 passed, 0 failed, 0 skipped**. This includes all eight required cases, the starter HTTP-handler example, and a supplemental delayed-refresh MVVM check.
 
 | Case | Result | Verification |
 |---|---|---|
@@ -27,11 +27,23 @@ Result: **10 passed, 0 failed, 0 skipped**. The run covered all eight required c
 
 ### MA-01 — Responsive External Operations: Verified
 
-The HubLink service was run at `http://127.0.0.1:5080` with branch `BR-001`. The published app was exercised with the 10-second delay option. The app remained usable during the wait, completed successfully, and displayed five received shipments. An unavailable service at port `5999` produced a connection failure message while the previously saved shipment rows remained available.
+The HubLink service ran at `http://127.0.0.1:5080` with branch `BR-001`. During the 10-second delayed request, the app remained usable for a status-filter change and then reported success with five shipments. A request to the unavailable service at port `5999` displayed a connection failure while preserving previously saved shipments.
+
+![MA-01 delayed request in progress](verification-images/MA-01-delay-in-progress.png)
+
+![MA-01 delayed request completed with five shipments](verification-images/MA-01-delay-complete.png)
+
+![MA-01 failed request with saved shipments retained](verification-images/MA-01-request-failure.png)
 
 ### MA-02 — Self-Contained Windows x64 Release: Verified
 
 The published `RouteWatch.Desktop.exe` was launched from `publish/win-x64` outside Visual Studio. The release folder contained its app configuration, runtime files, and bundled dependencies. The app loaded five saved `BR-001` shipments and displayed their summary counts. CSV export completed; the resulting file contained the expected header and five shipment rows, including correctly escaped comma and quote values.
+
+![MA-02 published release files](verification-images/MA-02-release-files.png)
+
+![MA-02 app running with locally saved records](verification-images/MA-02-app-running.png)
+
+![MA-02 CSV export](verification-images/MA-02-csv-export.png)
 
 ## Release result
 

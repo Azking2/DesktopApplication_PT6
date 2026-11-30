@@ -41,8 +41,9 @@ The self-contained release is in `RouteWatch-Starter\publish\win-x64`. Run `Rout
 
 ## Verification
 
-The recorded automated result is **10 passed, 0 failed, 0 skipped**. See `Verification-Record.md` for results and remaining manual checks.
+The recorded automated result is **10 passed, 0 failed, 0 skipped**. See `Verification-Record.md` for automated results and manual acceptance outcomes.
 
 ## Acknowledgement
 
 AI assistance was used to review the task requirements, repair the application, implement tests, and prepare verification notes. Both students should review the changes and be ready to explain the synchronization and test cases.
+
